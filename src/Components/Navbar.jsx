@@ -92,7 +92,7 @@ const Navbar = () => {
           <div className="flex items-center">
             <Link to="/" className="flex-shrink-0 flex items-center space-x-2">
               <MdWork className="w-8 h-8 text-[#006A71]" />
-              <span className="text-[#006A71] text-2xl font-bold tracking-tight">JobPortal</span>
+              <span className="text-[#006A71] text-2xl font-bold tracking-tight">JobTrack</span>
             </Link>
           </div>
           
