@@ -24,24 +24,20 @@ const Footer = () => {
               Connecting talented professionals with their dream careers. Find your perfect job match with our advanced job matching platform.
             </p>
             <div className="flex items-center space-x-4">
-              <a href="https://www.linkedin.com/in/mdrijoanmaruf/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
+              <a href="https://www.linkedin.com/in/shakildv/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
                 <FaLinkedinIn className="h-5 w-5" />
               </a>
               <a href="https://x.com/rijianmaruf" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
                 <FaTwitter className="h-5 w-5" />
               </a>
-              <a href="https://www.facebook.com/md.rijoanmaruf" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
+              <a href="https://www.facebook.com/share/15cNFg8Ftp/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
                 <FaFacebook className="h-5 w-5" />
               </a>
-              <a href="https://www.instagram.com/rijoanmaruf" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
-                <FaInstagram className="h-5 w-5" />
-              </a>
-              <a href="https://github.com/mdrijoanmaruf" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
+             
+              <a href="https://github.com/shakilcstdev" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
                 <FaGithub className="h-5 w-5" />
               </a>
-              <a href="https://leetcode.com/u/mdrijoanmaruf/" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#006A71] transition-colors">
-                <SiLeetcode className="h-5 w-5" />
-              </a>
+              
             </div>
           </div>
 
@@ -126,9 +122,7 @@ const Footer = () => {
             <div className="text-sm text-gray-500">
               © {currentYear} JobPortal. All rights reserved.
             </div>
-            <div className="md:text-center text-sm text-gray-500">
-              Developed By <a href="https://rijoan.com" target="_blank" rel="noopener noreferrer" className="text-[#006A71] hover:underline font-medium">Md Rijoan Maruf</a>
-            </div>
+           
             <div className="md:mt-0 flex flex-wrap gap-4">
               <Link to="/privacy" className="text-sm text-gray-500 hover:text-[#006A71]">
                 Privacy Policy
